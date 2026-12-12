@@ -89,7 +89,8 @@ if (workLink) {
 }
 
 // Add preload animation for HOME, SHOWREEL, CONTACT links
-const homeLink = document.querySelector('a[href="index.html"]');
+const homeHref = window.location.pathname.includes('/ru/') ? '/ru/' : '/';
+const homeLink = document.querySelector(`a[href="${homeHref}"]`);
 const showreelLink = document.querySelector('a[href="showreel.html"]');
 const contactLink = document.querySelector('a[href="contact.html"]');
 
